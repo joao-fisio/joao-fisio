@@ -1,4 +1,4 @@
-Sou fisioterapeuta e mestrando pelo Programa de Pós-Graduação em Ciências da Reabilitação.
+Sou fisioterapeuta e mestrando pelo Programa de Pós-Graduação em Ciências da Reabilitação da Universidade Federal de Santa Catarina.
 
 
 <p align="left">
