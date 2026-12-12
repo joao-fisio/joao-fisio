@@ -1,5 +1,6 @@
 Sou fisioterapeuta e mestrando pelo Programa de Pós-Graduação em Ciências da Reabilitação da Universidade Federal de Santa Catarina.
 
+*I am a physical therapist and a master's student in the Graduate Program in Rehabilitation Sciences at the Federal University of Santa Catarina, Brazil.*
 
 <p align="left">
   <a href="https://busca-cv-lattes.cnpq.br/curriculo/4088929518963835"><img src="https://img.shields.io/badge/Lattes-39734D?style=flat-square&logo=academia&logoColor=white" /></a>&nbsp;
