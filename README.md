@@ -1,3 +1,5 @@
+<img src="https://i.pinimg.com/originals/29/90/4b/29904b826dfb3bfb121c7d18ca25abbe.gif" width="100%" alt="Campo com flores alaranjadas" />
+
 Sou fisioterapeuta e mestrando pelo Programa de Pós-Graduação em Ciências da Reabilitação da Universidade Federal de Santa Catarina.
 
 *I am a physical therapist and a master's student in the Graduate Program in Rehabilitation Sciences at the Federal University of Santa Catarina, Brazil.*
