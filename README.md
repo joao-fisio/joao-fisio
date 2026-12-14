@@ -1,4 +1,4 @@
-<img src="https://i.pinimg.com/originals/29/90/4b/29904b826dfb3bfb121c7d18ca25abbe.gif" width="100%" alt="Campo com flores alaranjadas" />
+<img src="https://wsrv.nl/?url=i.pinimg.com/originals/29/90/4b/29904b826dfb3bfb121c7d18ca25abbe.gif&cx=0&cy=75&cw=600&ch=150&n=-1&output=gif" width="100%" alt="Campo com flores alaranjadas" />
 
 Sou fisioterapeuta e mestrando pelo Programa de Pós-Graduação em Ciências da Reabilitação da Universidade Federal de Santa Catarina.
 
